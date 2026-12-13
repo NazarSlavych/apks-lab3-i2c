@@ -1,0 +1,13 @@
+VCD info: dumpfile i2c.vcd opened for output.
+t= 200.25 us  READ  addr=0x50 -> rdata=0xa5 ack_error=0
+[PASS] 1: read 0x50 returns 0xA5
+t= 420.29 us  WRITE addr=0x50 data=0x3C ack_error=0 slave.mem=0x3c
+[PASS] 2: write 0x3C to 0x50
+t= 640.33 us  READ  addr=0x50 -> rdata=0x3c ack_error=0
+[PASS] 3: read back 0x3C
+t= 770.37 us  WRITE addr=0x23 ack_error=1
+[PASS] 4: NACK from absent address 0x23
+[PASS] 5: 4 START and 4 STOP on bus
+START=4 STOP=4
+ALL TESTS PASSED
+tb/tb_i2c_master.v:95: $finish called at 790370000 (1ps)
